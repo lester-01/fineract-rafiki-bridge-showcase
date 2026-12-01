@@ -15,5 +15,10 @@
     "website": "https://fineract-rafiki.benlester.me"
   },
   "reviewed_at": "2026-11-03",
-  "display_name": "Fineract and Rafiki bridge"
+  "display_name": "Fineract and Rafiki bridge",
+  "part_of": [
+    {
+      "repo": "fineract-rafiki-bridge"
+    }
+  ]
 }
